@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Neuro-Salah Blueprint</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Orbitron:wght@500;700&family=Poppins:wght@400;600;700&display=swap');
+
+        :root {
+            --tech-blue: #2563eb;
+            --deep-navy: #0f172a;
+            --cyan-glow: #06b6d4;
+            --brain-pink: #db2777;
+            --light-bg: #f1f5f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--light-bg);
+            color: #334155;
+            line-height: 1.6;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        /* Blueprint Header */
+        header {
+            background: var(--deep-navy);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid var(--cyan-glow);
+            background-image: radial-gradient(var(--tech-blue) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            margin: 0;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            color: var(--cyan-glow);
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .intro-box {
+            background: white;
+            border-left: 5px solid var(--tech-blue);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Chapter Cards */
+        .chapter-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            page-break-inside: avoid;
+            border: 1px solid #e2e8f0;
+        }
+
+        .chapter-header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .icon-box {
+            background: var(--deep-navy);
+            color: white;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        .chapter-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--deep-navy);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Science vs Mindset Grid */
+        .grid-split {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .info-block {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid #cbd5e1;
+        }
+
+        .block-science { border-color: var(--cyan-glow); background: #ecfeff; }
+        .block-mindset { border-color: var(--brain-pink); background: #fdf2f8; }
+
+        .label {
+            display: inline-block;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+
+        .lbl-sci { background: var(--cyan-glow); color: var(--deep-navy); }
+        .lbl-mind { background: var(--brain-pink); color: white; }
+
+        /* Bonus Section */
+        .bonus-section {
+            background: var(--deep-navy);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            position: relative;
+        }
+
+        .bonus-title {
+            color: var(--cyan-glow);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 10px;
+        }
+
+        .hack-item {
+            background: rgba(255,255,255,0.1);
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid var(--tech-blue);
+        }
+
+        .hack-head {
+            color: var(--cyan-glow);
+            font-weight: bold;
+            font-family: 'Poppins', sans-serif;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            border-top: 2px solid #cbd5e1;
+        }
+
+        .quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--deep-navy);
+            font-weight: 600;
+        }
+
+        .author-box {
+            margin-top: 20px;
+            font-size: 0.95rem;
+        }
+
+        .social-link {
+            color: var(--tech-blue);
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 5px;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .bonus-section { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .block-science, .block-mindset { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THE NEURO-SALAH <br>BLUEPRINT 🧬</h1>
+        <div class="subtitle">Hack Your Brain with Salah | Science + Spirituality</div>
+        <p style="margin-top: 15px; opacity: 0.9;">নামাজ, নিউরোসায়েন্স এবং ফোকাস বাড়ানোর আল্টিমেট গাইড</p>
+    </header>
+
+    <div class="intro-box">
+        <strong>🤔 ইবাদত নাকি টেকনোলজি?</strong><br>
+        আল্লাহ মানুষকে সৃষ্টি করেছেন, তাই মানুষের ম্যানুয়াল (কুরআন) এবং মেইনটেনেন্স গাইড (নামাজ) তিনিই ভালো জানেন। নামাজ কোনো সাধারণ ব্যায়াম নয়, এটি আপনার রুহ এবং ব্রেইনের সংযোগ ঘটানোর একটি <strong>প্রিসিশন-ইঞ্জিনিয়ারড (Precision-Engineered)</strong> পদ্ধতি।
+    </div>
+
+    <div class="chapter-card">
+        <div class="chapter-header">
+            <div class="icon-box">💧</div>
+            <div class="chapter-title">চ্যাপ্টার ১: ওযু - দ্য সেন্সরি রিসেট</div>
+        </div>
+        <div class="grid-split">
+            <div class="info-block block-science">
+                <span class="label lbl-sci">SCIENCE</span>
+                <p style="margin: 5px 0 0;">আমাদের শরীরের শেষ প্রান্তগুলোতে (হাত-পা-মুখ) সবচেয়ে বেশি স্নায়ু থাকে। ঠান্ডা পানি যখন এগুলোতে লাগে, তখন <strong>'Mammalian Dive Reflex'</strong> কাজ করে, যা হার্ট রেট কমিয়ে দেয় এবং শরীরকে শান্ত করে।</p>
+            </div>
+            <div class="info-block block-mindset">
+                <span class="label lbl-mind">MINDSET</span>
+                <p style="margin: 5px 0 0;">ওযু মানে শুধু ধোয়া নয়, এটি হলো দুনিয়ার কোলাহল থেকে ব্রেইনকে <strong>'লগ আউট'</strong> করার প্রস্তুতি।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="chapter-card">
+        <div class="chapter-header">
+            <div class="icon-box">🧘</div>
+            <div class="chapter-title">চ্যাপ্টার ২: তাকবীর ও কিয়াম - দ্য ফোকাস মোড</div>
+        </div>
+        <div class="grid-split">
+            <div class="info-block block-science">
+                <span class="label lbl-sci">POSTURE & SOUND</span>
+                <p style="margin: 5px 0 0;">সোজা হয়ে দাঁড়ালে এবং দৃষ্টি নির্দিষ্ট স্থানে ফিক্স করলে (Visual Anchoring) আমাদের ব্রেইনের <strong>'Reticular Activating System (RAS)'</strong> অপ্রয়োজনীয় চিন্তা ফিল্টার করা শুরু করে। আরবী অক্ষরের ভাইব্রেশন (Makhraj) আমাদের বুকের ভেতরে রেজোন্যান্স তৈরি করে, যা <strong>'Vagus Nerve'</strong> কে হিলিং সিগন্যাল পাঠায়।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="chapter-card">
+        <div class="chapter-header">
+            <div class="icon-box">🧠</div>
+            <div class="chapter-title">চ্যাপ্টার ৩: রুকু ও সিজদা - দ্য ব্রেইন বুস্টার</div>
+        </div>
+        <div class="grid-split">
+            <div class="info-block block-science">
+                <span class="label lbl-sci">NEUROPLASTICITY</span>
+                <p style="margin: 5px 0 0;"><strong>Ruku:</strong> মেরুদণ্ড সোজা করে রুকু দিলে লোয়ার ব্যাক পেইন কমে এবং কিডনিতে রক্ত সঞ্চালন বাড়ে।</p>
+                <p style="margin: 10px 0 0;"><strong>Sujood (The Core Hack):</strong> এখানে গ্র্যাভিটির কারণে ব্রেইনের প্রি-ফ্রন্টাল কর্টেক্সে রক্ত যাওয়া, ইলেকট্রোম্যাগনেটিক ডিসচার্জ (Grounding) এবং আলফা ওয়েভ অ্যাক্টিভেশন ঘটে।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="chapter-card">
+        <div class="chapter-header">
+            <div class="icon-box">🤝</div>
+            <div class="chapter-title">চ্যাপ্টার ৪: তাশাহহুদ ও সালাম - গ্রাটিটিউড লুপ</div>
+        </div>
+        <div class="grid-split">
+            <div class="info-block block-mindset">
+                <span class="label lbl-mind">DOPAMINE RELEASE</span>
+                <p style="margin: 5px 0 0;"><strong>Affirmation:</strong> আত্তাহিয়াতু পড়া মানে হলো আল্লাহর সাথে কথোপকথন ভিজ্যুয়ালাইজ করা।</p>
+                <p style="margin: 10px 0 0;"><strong>Salam:</strong> ডানে ও বামে সালাম ফেরানো মানে ঘাড়ের নার্ভ রিল্যাক্স করা এবং সামাজিকভাবে শান্তি (Peace) ছড়িয়ে দেওয়ার মাধ্যমে <strong>সেরোটোনিন (Happy Hormone)</strong> রিলিজ করা।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bonus-section">
+        <div class="bonus-title">🚀 BONUS: 3 SALAH HACKS (Quick Wins)</div>
+        
+        <div class="hack-item">
+            <span class="hack-head">1. The 15-Minute Rule</span>
+            আজানের সাথে সাথে নামাজে না দাঁড়িয়ে ১৫ মিনিট আগে ফোন ছেড়ে দিন। ব্রেইনকে কুল-ডাউন হতে দিন।
+        </div>
+        
+        <div class="hack-item">
+            <span class="hack-head">2. Death Visualization</span>
+            ভাবুন এটিই আপনার জীবনের শেষ নামাজ। (এটি ফোকাস ১০০% বাড়িয়ে দেয়)।
+        </div>
+        
+        <div class="hack-item">
+            <span class="hack-head">3. Meaning Connection</span>
+            অন্তত সূরা ফাতিহার অর্থ বুঝে পড়ুন। অর্থ না বুঝলে ব্রেইন বোর হয়ে যায়।
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="quote">"নামাজ আপনার সময়ের অপচয় নয়, এটি আপনার প্রোডাক্টিভিটির রিচার্জার।"</div>
+        <div class="author-box">
+            <strong>ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar<br>
+            <br>
+            <a href="https://www.youtube.com/@IHTISHAMUL" class="social-link">🎥 YouTube Channel</a> | 
+            <a href="https://www.facebook.com/naeemazhar2" class="social-link">📘 Facebook</a>
+        </div>
+    </div>
+
+</body>
+</html>
